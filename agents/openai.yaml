@@ -1,0 +1,4 @@
+interface:
+  display_name: "3GPP Invalidity Evidence"
+  short_description: "Assess claim novelty and inventive step using 3GPP evidence"
+  default_prompt: "Use $3gpp-invalidity-evidence to assess novelty and inventive step for a patent claim, then summarize the supporting 3GPP evidence and search coverage."
