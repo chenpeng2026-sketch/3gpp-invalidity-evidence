@@ -37,6 +37,8 @@
 31. Required meetings reconciled against execution records; no unexplained gaps
 32. Cross-work-group triggers processed; required expansions completed rather than only known-document lookups
 
+第21项分别记录应核验篇数、取件已登记篇数、正文已核验篇数。两路 Top 5 并集和适用专题 Top 10 各自逐篇对账；任一应核验文献经原件补取仍缺可判读正文，或尚未实际阅读和定位正文，第21项为 `incomplete`，整体保持 `Status: workflow incomplete`。
+
 第30—32项为范围覆盖硬门禁。报告须附特征—工作组覆盖表与工作组—会议执行表，并链接支持各项完成状态的记录。任何必查组未完成、应查会议漏查或动态扩组未执行时，整体保持`workflow incomplete`；主工作组完成、引用分支终止或补入单篇文件均不能替代这些门禁。用户明确限定的范围须单独注明。
 
 ## 证据状态
